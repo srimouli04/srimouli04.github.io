@@ -1,13 +1,14 @@
 ---
 layout: post
+category: Machine learning
 classes : wide
 author_profile: true
 title: "Understanding the Bias-Variance Tradeoff: A Mathematical Perspective"
+question: "When does a better fit make a worse model?"
 toc: true
 toc_label : Table of contents
 toc_icon: "list"
-canonical_url: "https://srimouli04.github.io/Bias_and_Variance_Trade-off"
-excerpt: "The pros and cons of bias and variance trade off"
+excerpt: "An introduction to bias, variance, regularization, and generalization in predictive modeling."
 toc_sticky : false
 image: /images/blog_posts/biasvariance.png
 header-includes: |
@@ -24,9 +25,8 @@ header-includes: |
 It's critical to understand prediction mistakes whenever we talk about model prediction (bias and variance). The capacity of a model to minimise bias and variation is subject to a tradeoff. Gaining a good comprehension of these inaccuracies will assist us not just in developing correct models, but also in eliminating the errors of overfitting and underfitting.
 
 Machine learning models are a powerful tool for making predictions based on data. However, as the famous statistician George Box once said, "All models are wrong, but some are useful." One of the key concepts in understanding how to make a model useful is the bias-variance tradeoff.
-{:refdef: style="text-align: center;"}
-![Bias Variance Trade-off](/images/blog_posts/biasvariance.png)
-{: refdef}
+![Bias–variance trade-off illustration](/images/blog_posts/biasvariance.png)
+
 ## What is Bias?
 Bias refers to the difference between the predicted values of a model and the true values. Mathematically, we can express this as:
 
@@ -45,7 +45,7 @@ As the famous computer scientist David MacKay said, "A model is not a true repre
 
 One way to achieve this balance is to use a technique called regularization, which is a method of adding a penalty term to the model's cost function, to reduce the model's complexity and prevent overfitting. For example, L1 and L2 regularization, which adds the absolute value or square of the model weights to the cost function respectively.
 
-## Mathematical illustration :
+## Mathematical illustration
 A simple mathematical example that illustrates the bias-variance tradeoff is linear regression. Linear regression is a model that tries to fit a line to a set of data points. The goal is to find the line that best fits the data, which can be represented mathematically as:
 
 $$y = mx + b$$

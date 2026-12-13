@@ -1,0 +1,10 @@
+{% assign story = include.story %}
+<article class="dispatch-story{% if include.lead %} dispatch-lead{% endif %}" id="{{ story.id | escape }}">
+  <p class="dispatch-kicker"><span>{{ include.number | default: '01' }}</span> {{ story.section | escape }}{% if include.lead %} / THE LEAD{% endif %}</p>
+  {% if include.lead %}<h2 class="dispatch-headline">{% else %}<h3 class="dispatch-headline">{% endif %}<a href="{{ story.source_url | escape }}" rel="noopener noreferrer">{{ story.title | escape }}</a>{% if include.lead %}</h2>{% else %}</h3>{% endif %}
+  <p class="dispatch-source">{{ story.source_name | escape }} · Source published {{ story.published | escape }}</p>
+  <p class="dispatch-summary">{{ story.summary | escape }}</p>
+  <div class="dispatch-importance"><h4>Why it matters</h4><p>{{ story.why_it_matters | escape }}</p></div>
+  {% if story.engineering_lens %}<div class="dispatch-lens"><h4>Engineering lens</h4><p>{{ story.engineering_lens | escape }}</p></div>{% endif %}
+  <a class="dispatch-original" href="{{ story.source_url | escape }}" rel="noopener noreferrer">Read the original source &nearr;</a>
+</article>

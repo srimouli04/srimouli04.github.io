@@ -1,14 +1,14 @@
 ---
 layout: post
-category: general
+category: Speech AI
 classes : wide
 author_profile: true
 title: "The Power of Intonation"
+question: "How much meaning lives beyond the words?"
 toc: true
 toc_label : Table of contents
 toc_icon: "list"
-canonical_url: "https://srimouli04.github.io/sound_and_emotion"
-excerpt: "How Sound Shapes Emotion"
+excerpt: "How pitch, rhythm, and volume shape spoken meaning—and why emotion tagging matters in speech-enabled systems."
 toc_sticky : false
 image: /images/blog_posts/sound_and_emotion.png
 display_html_image: true
@@ -22,7 +22,7 @@ header-includes: |
     \fancyfoot[LE,RO]{\thepage}
 
 ---
-![](/images/blog_posts/sound_and_emotion.png)  
+![Illustration accompanying the discussion of sound and emotion](/images/blog_posts/sound_and_emotion.png)
 
 Sound plays a crucial role in how we communicate and express our emotions. While the words we use convey the meaning of our message, the way we say them can greatly impact the emotion being conveyed. One of the most important aspects of sound in conveying emotion is intonation.
 

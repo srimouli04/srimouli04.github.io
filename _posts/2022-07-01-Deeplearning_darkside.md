@@ -1,10 +1,11 @@
 ---
 layout: post
+kind: view
 category: Book review
 classes : wide
 author_profile: true
 title: "The Dark Side of Deep Learning: Uncovering the Ethical Implications of Autonomous Decision-Making"
-canonical_url: "https://srimouli04.github.io/sound_and_emotion"
+question: "Who is accountable when a model makes the decision?"
 excerpt: "The Dark Side of Deep Learning: Uncovering the Ethical Implications of Autonomous Decision-Making"
 image: /images/blog_posts/Dark side.jpg
 display_html_image: true
@@ -20,7 +21,7 @@ header-includes: |
     \fancyfoot[LE,RO]{\thepage}
 
 ---
-![](/images/blog_posts/Dark side.jpg)
+![Illustration accompanying the discussion of deep learning ethics](/images/blog_posts/Dark side.jpg)
 
 Artificial intelligence and deep learning technologies are rapidly advancing, providing a host of benefits in various industries. However, with the rise of AI and autonomous decision-making systems comes the need to carefully consider their potential ethical implications. In this blog post, we will delve into the dark side of deep learning, examining the potential ethical implications of autonomous decision-making and discussing the need for ethical guidelines and regulations.
 

@@ -1,10 +1,11 @@
 ---
 layout: post
-category: ethics of ai
+kind: view
+category: AI ethics
 classes : wide
 author_profile: true
 title: "Navigating the Ethics of AI: Balancing Opportunities and Risks"
-canonical_url: "https://srimouli04.github.io/sound_and_emotion"
+question: "How do we balance AI opportunity with responsibility?"
 excerpt: "Navigating the Ethics of AI: Balancing Opportunities and Risks"
 image: /images/blog_posts/ethics_ai.jpg
 display_html_image: true
@@ -20,7 +21,7 @@ header-includes: |
 
 ---
 ## The Ethics of AI: Challenges and Opportunities
-![](/images/blog_posts/ethics_ai.jpg)
+![Robot photograph accompanying the essay on AI ethics](/images/blog_posts/ethics_ai.jpg)
 
 Artificial intelligence (AI) is a rapidly advancing technology that has the potential to revolutionize the world we live in. While it presents numerous opportunities for improving our lives and increasing efficiency, there are also significant ethical considerations that must be taken into account to ensure that AI is developed and used in a responsible and ethical manner.
 
@@ -52,5 +53,6 @@ Governments, industry leaders, and researchers should work together to establish
 
 Ultimately, the development and use of AI presents significant opportunities and challenges. While AI has the potential to transform our lives for the better, we must ensure that it is developed and used in a way that is consistent with human values and respects human rights. By establishing ethical principles, involving diverse perspectives, and implementing robust oversight and regulation, we can ensure that AI is used responsibly and ethically.
 
-#### Image Credits : 
-<a href="https://www.pexels.com/photo/white-robot-toy-in-close-up-photography-8294551/"> <b><u>Photo by Pavel Danilyuk from Pexels</u></b>
+## Image credits
+
+[Photo by Pavel Danilyuk from Pexels](https://www.pexels.com/photo/white-robot-toy-in-close-up-photography-8294551/)

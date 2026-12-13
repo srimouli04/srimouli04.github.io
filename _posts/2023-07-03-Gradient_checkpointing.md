@@ -4,11 +4,11 @@ category: Deep learning
 classes : wide
 author_profile: true
 title: "Gradient Checkpointing"
+question: "Can more computation buy back GPU memory?"
 toc: False
 toc_label : Table of contents
 toc_icon: "list"
-canonical_url: "https://srimouli04.github.io/gradientcheckpointing"
-excerpt: "Gradient Checkpointing"
+excerpt: "The memory–computation trade-off behind training larger neural networks: checkpoint activations, recompute intermediate results, and reduce memory use."
 toc_sticky : false
 image: /images/blog_posts/gradient_checkpointing.png
 display_html_image: false
@@ -22,11 +22,10 @@ header-includes: |
     \fancyfoot[LE,RO]{\thepage}
 
 ---
-![](/images/blog_posts/Grad_checkpoint.png){: .no-markdown}
-<p style="text-align: center;"><u>Image from the paper Training Deep Nets with Sublinear Memory Cost</u></p>
+![Activation checkpointing diagram from Training Deep Nets with Sublinear Memory Cost](/images/blog_posts/Grad_checkpoint.png)
+*Image from the paper Training Deep Nets with Sublinear Memory Cost.*
+{: .image-caption}
 
-
-# An Introduction to Gradient Checkpointing
 
 Gradient checkpointing is a powerful technique used in deep learning to address memory limitations during the backward pass of neural network training. In this blog post, we will explore the concept of gradient checkpointing and its practical implications.
 
@@ -82,9 +81,10 @@ Continued Gradient Computation:
 $$ {% endraw %}
 
 By recomputing the discarded activations, we reduce memory usage while sacrificing additional computation time. This trade-off allows us to train larger models or increase batch sizes, leading to improved performance or better utilization of available resources.
-Benefits and Trade-offs
 
-## Gradient checkpointing offers several benefits in the context of deep learning:
+## Benefits and trade-offs
+
+Gradient checkpointing offers several benefits in the context of deep learning:
 
 ### Memory Reduction: 
 By selectively storing and recomputing intermediate activations, gradient checkpointing reduces memory requirements during the backward pass, making it possible to work with larger models or limited resources.
@@ -109,6 +109,6 @@ As deep learning research progresses, techniques like gradient checkpointing con
 
 I hope you found this introduction to gradient checkpointing insightful! If you want to delve deeper into this topic, I recommend exploring research papers and resources that discuss gradient checkpointing in more detail.
 
-#### References:
+## References
 1. <a href="https://arxiv.org/pdf/1604.06174v2.pdf">https://arxiv.org/pdf/1604.06174v2.pdf </a>
 2. <a href="https://stevenwalton.github.io/tutorial/ml/cnn/2020/09/26/Checkpointing.html">https://stevenwalton.github.io/tutorial/ml/cnn/2020/09/26/Checkpointing.html</a>

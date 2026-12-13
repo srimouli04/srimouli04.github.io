@@ -1,0 +1,8 @@
+{% assign words = include.post.content | strip_html | number_of_words %}
+{% assign minutes = words | plus: 199 | divided_by: 200 %}
+{% assign kind = include.post.kind | default: 'article' %}
+<article class="article-card" {% if include.searchable %}data-article data-kind="{{ kind | escape }}" data-search="{{ include.post.title | append: ' ' | append: include.post.category | append: ' ' | append: include.post.tags | escape | downcase }}"{% endif %}>
+  <div class="article-date"><time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: '%b %Y' }}</time><span>{{ minutes | at_least: 1 }} min read</span></div>
+  <div class="article-summary"><p class="article-topic"><span class="kind-label">{% case kind %}{% when 'view' %}View{% when 'news' %}News{% else %}Article{% endcase %}</span> · {{ include.post.category | default: 'Machine learning' | escape }}</p><h3><a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a></h3><p>{{ include.post.description | default: include.post.excerpt | strip_html | normalize_whitespace | truncate: 190 }}</p></div>
+  <span class="article-arrow" aria-hidden="true">&nearr;</span>
+</article>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" fill="none">
+  <!-- Original geometric illustration; not a historical instrument or sacred diagram. -->
+  <rect x="12" y="12" width="396" height="416" rx="198" stroke="#bdac93"/>
+  <path d="M24 220h372M210 24v392" stroke="#b7ab96" stroke-dasharray="2 7"/>
+  <circle cx="210" cy="220" r="158" stroke="#a3a7b7"/>
+  <circle cx="210" cy="220" r="144" stroke="#a3a7b7" stroke-dasharray="1 8"/>
+  <circle cx="210" cy="220" r="104" stroke="#ac8e68"/>
+  <circle cx="210" cy="220" r="52" stroke="#c6baa7"/>
+  <g stroke="#798293">
+    <ellipse cx="210" cy="220" rx="158" ry="55" transform="rotate(-39 210 220)"/>
+    <ellipse cx="210" cy="220" rx="158" ry="55" transform="rotate(39 210 220)"/>
+    <path d="m210 62 137 237H73L210 62Z"/>
+  </g>
+  <path d="m210 220 105-118M210 220 73 299M210 220l68 95" stroke="#aa765a"/>
+  <path d="M210 50v24M210 366v24M40 220h24M356 220h24" stroke="#776349"/>
+  <g fill="#f3ecdf" stroke="#9b7154"><circle cx="210" cy="62" r="5"/><circle cx="73" cy="299" r="5"/><circle cx="347" cy="299" r="5"/><circle cx="315" cy="102" r="8"/></g>
+  <circle cx="210" cy="220" r="8" fill="#7d667e"/>
+  <circle cx="210" cy="220" r="18" stroke="#7d667e"/>
+  <g fill="#716754" font-family="Georgia,serif" font-size="11" text-anchor="middle"><text x="210" y="44">I</text><text x="387" y="224">II</text><text x="210" y="409">III</text><text x="32" y="224">IV</text></g>
+</svg>

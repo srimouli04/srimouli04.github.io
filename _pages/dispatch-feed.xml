@@ -1,0 +1,22 @@
+---
+layout: null
+permalink: /dispatch/feed.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Engineering Dispatch</title>
+  <subtitle>AI, systems, and research, with an engineering lens.</subtitle>
+  <id>{{ '/dispatch/' | absolute_url | xml_escape }}</id>
+  <link href="{{ '/dispatch/' | absolute_url | xml_escape }}"/>
+  <link href="{{ '/dispatch/feed.xml' | absolute_url | xml_escape }}" rel="self"/>
+  {% assign editions = site.editions | sort: 'date' | reverse %}
+  <updated>{% if editions.size > 0 %}{{ editions.first.date | date_to_xmlschema }}{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</updated>
+  <author><name>{{ site.author.name | xml_escape }}</name></author>
+  {% for edition in editions limit:30 %}<entry>
+    <title>{{ edition.title | xml_escape }}</title>
+    <id>{{ edition.url | absolute_url | xml_escape }}</id>
+    <link href="{{ edition.url | absolute_url | xml_escape }}"/>
+    <updated>{{ edition.date | date_to_xmlschema }}</updated>
+    <summary>{{ edition.description | xml_escape }}</summary>
+  </entry>{% endfor %}
+</feed>

@@ -1,0 +1,34 @@
+# Srimouli Borusu
+
+> Personal website of Srimouli Borusu, Staff Data Scientist. Original writing on AI architecture, machine learning, speech and conversational AI, evaluation, and production systems.
+
+This is a personal publication, not an official statement from an employer. Articles, personal views, and curated Dispatch editions are distinct content types. Dispatch edition dates do not imply that linked sources were published on that date. Follow original-source links for the underlying research or reporting; engineering lenses are editorial commentary, not source claims. Foundational reading editions are not breaking news.
+
+## Main pages
+
+- [Home]({{ '/' | absolute_url }}): Professional scope and selected writing.
+- [About]({{ '/about/' | absolute_url }}): Biography, career context, and intellectual influences.
+- [Writing]({{ '/writing/' | absolute_url }}): Searchable articles, views, and news notes.
+- [The Engineering Dispatch]({{ '/dispatch/' | absolute_url }}): Latest curated engineering edition.
+- [Dispatch archive]({{ '/dispatch/archive/' | absolute_url }}): Dated editions and source context.
+
+## Published writing
+{% for post in site.posts %}
+- [{{ post.title | replace: '[', '(' | replace: ']', ')' | normalize_whitespace }}]({{ post.url | absolute_url }}): {{ post.date | date: '%Y-%m-%d' }} · {{ post.kind | default: 'article' }}. {{ post.description | default: post.excerpt | strip_html | normalize_whitespace }}
+{% endfor %}
+## Dispatch editions
+{% assign editions = site.editions | sort: 'date' | reverse %}{% for edition in editions %}
+- [{{ edition.title | replace: '[', '(' | replace: ']', ')' | normalize_whitespace }}]({{ edition.url | absolute_url }}): {{ edition.date | date: '%Y-%m-%d' }} · {{ edition.edition_type | normalize_whitespace }}. {{ edition.description | normalize_whitespace }}
+{% endfor %}
+## Feeds and discovery
+
+- [Writing Atom feed]({{ '/feed.xml' | absolute_url }}): Published posts.
+- [Dispatch Atom feed]({{ '/dispatch/feed.xml' | absolute_url }}): Curated editions.
+- [Sitemap]({{ '/sitemap.xml' | absolute_url }}): Public site URLs.
+
+## Optional
+
+- [GitHub](https://github.com/srimouli04): Public code profile.
+- [LinkedIn](https://www.linkedin.com/in/srimouli/): Professional profile.
+
+This file is a navigation aid, not an access-control policy or a grant of rights to linked third-party material. It is generated from the site's public publishing collections.

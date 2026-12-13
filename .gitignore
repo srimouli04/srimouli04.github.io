@@ -5,9 +5,19 @@ _site
 .jekyll-cache
 _drafts
 
-### Gulp ###
-package.json
+### Local dependencies and secrets ###
 /node_modules/
+/.next/
+/out/
+/public/images/
+/public/legacy/
+*.tsbuildinfo
+/vendor/
+/.bundle/
+.env
+.env.*
+venv/
+.venv/
 
 
 ### Atom ###

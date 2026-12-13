@@ -1,10 +1,11 @@
 ---
 layout: post
+kind: view
 category: Book review
 classes : wide
 author_profile: true
 title: "Inner Engineering | Book Review"
-canonical_url: "https://srimouli04.github.io/Inner Engineering"
+question: "What does it mean to engineer from within?"
 excerpt: "Inner Engineering"
 image: /images/blog_posts/Inner engineering/1.png
 display_html_image: true
@@ -22,13 +23,13 @@ header-includes: |
 ---
 This is my take on exploring the book Inner engineering by Sadhguru
 
-![](/images/blog_posts/Inner engineering/2.png)
-![](/images/blog_posts/Inner engineering/3.png)
-![](/images/blog_posts/Inner engineering/4.png)
-![](/images/blog_posts/Inner engineering/5.png)
-![](/images/blog_posts/Inner engineering/6.png)
-![](/images/blog_posts/Inner engineering/7.png)
-![](/images/blog_posts/Inner engineering/8.png)
-![](/images/blog_posts/Inner engineering/9.png)
-![](/images/blog_posts/Inner engineering/10.png)
-![](/images/blog_posts/Inner engineering/11.png)
+![Inner Engineering reading notes, image 1](/images/blog_posts/Inner%20engineering/2.png)
+![Inner Engineering reading notes, image 2](/images/blog_posts/Inner%20engineering/3.png)
+![Inner Engineering reading notes, image 3](/images/blog_posts/Inner%20engineering/4.png)
+![Inner Engineering reading notes, image 4](/images/blog_posts/Inner%20engineering/5.png)
+![Inner Engineering reading notes, image 5](/images/blog_posts/Inner%20engineering/6.png)
+![Inner Engineering reading notes, image 6](/images/blog_posts/Inner%20engineering/7.png)
+![Inner Engineering reading notes, image 7](/images/blog_posts/Inner%20engineering/8.png)
+![Inner Engineering reading notes, image 8](/images/blog_posts/Inner%20engineering/9.png)
+![Inner Engineering reading notes, image 9](/images/blog_posts/Inner%20engineering/10.png)
+![Inner Engineering reading notes, image 10](/images/blog_posts/Inner%20engineering/11.png)

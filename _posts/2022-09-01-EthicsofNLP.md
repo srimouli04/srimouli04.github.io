@@ -1,10 +1,11 @@
 ---
 layout: post
+kind: view
 category: NLP
 classes : wide
 author_profile: true
 title: "The Ethics of NLP: Implications for Privacy and Bias"
-canonical_url: "https://srimouli04.github.io/Inner Engineering"
+question: "What do language models inherit from their data?"
 excerpt: "The Ethics of NLP: Implications for Privacy and Bias"
 image: /images/blog_posts/ethics_nlp.jpg
 display_html_image: true
@@ -21,7 +22,7 @@ header-includes: |
 
 ---
 
-![](/images/blog_posts/ethics_nlp.jpg)
+![Projected numbers on a face, illustrating NLP and privacy](/images/blog_posts/ethics_nlp.jpg)
 
 Natural Language Processing (NLP) has become an integral part of modern life, from virtual assistants like Siri and Alexa to automated translation services. However, as with any new technology, NLP also presents a number of ethical concerns. In this post, we will explore the ethical considerations surrounding the use of NLP, including issues of privacy and bias.
 
@@ -41,6 +42,7 @@ To address issues of bias, it is important to carefully consider the data used t
 
 NLP has the potential to revolutionize the way we communicate and interact with machines, but it also presents a number of ethical concerns. To ensure that NLP is used responsibly and ethically, it is important to carefully consider the potential risks and benefits of the technology, and to take steps to mitigate any potential issues. By doing so, we can ensure that NLP is used to enhance our lives and improve society, rather than to harm or discriminate against certain groups of people.
 
-### Image Credits:
-<a href="https://www.pexels.com/photo/numbers-projected-on-face-5952651/"> <b><u>Photo by Mati Mango from Pexels</u></b>
+## Image credits
+
+[Photo by Mati Mango from Pexels](https://www.pexels.com/photo/numbers-projected-on-face-5952651/)
 

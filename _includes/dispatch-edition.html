@@ -1,0 +1,22 @@
+{% assign edition = include.edition %}
+{% assign editions = site.editions | sort: 'date' %}
+{% assign issue_number = 0 %}
+{% assign previous_edition = nil %}
+{% assign next_edition = nil %}
+{% for candidate in editions %}
+  {% if candidate.url == edition.url %}{% assign issue_number = forloop.index %}{% endif %}
+  {% if candidate.date < edition.date %}{% assign previous_edition = candidate %}{% endif %}
+  {% if candidate.date > edition.date and next_edition == nil %}{% assign next_edition = candidate %}{% endif %}
+{% endfor %}
+<div class="dispatch-shell shell">
+  <header class="dispatch-masthead"><p class="eyebrow"><span lang="sa">जिज्ञासा</span> / A JOURNAL OF ENGINEERING &amp; INQUIRY</p><h1>The Engineering<br class="dispatch-mobile-break"> Dispatch<span>.</span></h1><p>AI, systems, and research—read with an engineering lens.</p><p class="dispatch-byline">Edited by <a href="{{ '/about/' | relative_url }}">Srimouli Borusu</a> · Staff Data Scientist</p></header>
+  <div class="dispatch-utility"><p>No. {{ issue_number | prepend: '00' | slice: -3, 3 }} <span aria-hidden="true">/</span> <time datetime="{{ edition.date | date_to_xmlschema }}">{{ edition.date | date: '%B %-d, %Y' }}</time></p><p>{{ edition.edition_type | escape }} <span aria-hidden="true">/</span> {{ edition.stories.size }} stories</p><nav aria-label="Edition tools"><a href="{{ '/dispatch/archive/' | relative_url }}">Archive</a><a href="{{ '/dispatch/feed.xml' | relative_url }}">RSS</a><button type="button" data-print-edition hidden>Print / PDF</button></nav></div>
+  <section class="dispatch-opening" aria-labelledby="edition-title"><p class="eyebrow">THIS EDITION</p><h2 id="edition-title">{{ edition.title | escape }}</h2><div class="dispatch-editor-note">{{ edition.content }}</div></section>
+  <div class="dispatch-newspaper">
+    <div class="dispatch-main">{% assign lead = edition.stories | first %}{% include dispatch-story.html story=lead lead=true number='01' %}</div>
+    <aside class="dispatch-wire" aria-labelledby="dispatch-wire-title"><p class="eyebrow">THE SHORTLIST</p><h2 id="dispatch-wire-title">On the wire</h2><ol>{% for story in edition.stories offset:1 %}<li><span class="wire-index">{{ forloop.index | plus: 1 | prepend: '0' }}</span><div><p>{{ story.section | escape }} · {{ story.published | escape }}</p><h3><a href="#{{ story.id | escape }}">{{ story.title | escape }}</a></h3><span>{{ story.source_name | escape }}</span></div></li>{% endfor %}</ol><div class="dispatch-standard"><strong>Sources first. Context always.</strong><p>Original reporting belongs to its source. Summaries and engineering commentary are labeled separately. Edition dates are not source publication dates.</p></div></aside>
+  </div>
+  <section class="dispatch-rest" aria-label="More stories">{% for story in edition.stories offset:1 %}{% assign story_number = forloop.index | plus: 1 | prepend: '0' %}{% include dispatch-story.html story=story number=story_number %}{% endfor %}</section>
+  <nav class="dispatch-pagination" aria-label="Edition navigation">{% if previous_edition %}<a href="{{ previous_edition.url | relative_url }}">&larr; {{ previous_edition.date | date: '%b %-d, %Y' }}</a>{% else %}<span>First edition</span>{% endif %}<a href="{{ '/dispatch/archive/' | relative_url }}">All editions</a>{% if next_edition %}<a href="{{ next_edition.url | relative_url }}">{{ next_edition.date | date: '%b %-d, %Y' }} &rarr;</a>{% else %}<span>Latest edition</span>{% endif %}</nav>
+  <p class="dispatch-credit">Format inspiration: <a href="https://tdd.cat/">The Daily Diff</a> by Arpit Bhayani. This is an independent publication with its own implementation and editorial content.</p>
+</div>

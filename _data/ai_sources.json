@@ -1,0 +1,15 @@
+{
+  "lookback_hours": 72,
+  "max_stories": 12,
+  "max_per_source": 2,
+  "keywords": ["agent", "evaluation", "retrieval", "inference", "speech", "audio", "reasoning", "benchmark", "alignment", "multimodal", "language model", "transformer"],
+  "sources": [
+    {"id": "arxiv-ai", "name": "arXiv · Artificial Intelligence", "url": "https://rss.arxiv.org/rss/cs.AI", "section": "Research"},
+    {"id": "arxiv-cl", "name": "arXiv · Computation and Language", "url": "https://rss.arxiv.org/rss/cs.CL", "section": "Language & speech"},
+    {"id": "arxiv-lg", "name": "arXiv · Machine Learning", "url": "https://rss.arxiv.org/rss/cs.LG", "section": "Research"},
+    {"id": "huggingface", "name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "section": "Open source"},
+    {"id": "google-research", "name": "Google Research", "url": "https://research.google/blog/rss/", "section": "Research & engineering"},
+    {"id": "openai", "name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "section": "Industry"},
+    {"id": "hn-ai", "name": "Hacker News · AI keyword search", "url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+machine+learning", "section": "Community leads"}
+  ]
+}

@@ -1,19 +1,18 @@
 ---
 layout: post
-category: Course
+category: AI architecture
+reader_width: wide
 classes: wide
 author_profile: true
 title: "Production-Grade Multi-Tenant LLM Serving Platform"
+question: "What sits between a model and a reliable system?"
 toc: true
-canonical_url: "https://srimouli04.github.io/llm-gateway"
-excerpt: "Designing an LLM Gateway"
+excerpt: "A reference architecture for multi-tenant LLM serving: quotas, routing, caching, cost attribution, and production failure modes."
 toc_sticky: true
 image: images/blog_posts/llm-gateway.jpg
 display_html_image: false
 tags: featured
 ---
-
-# Production-Grade Multi-Tenant LLM Gateway
 
 ## 1. Problem Statement & Requirements
 
@@ -2134,6 +2133,7 @@ This production-grade multi-tenant LLM serving platform addresses all critical p
 - **Reliability**: 99.9% uptime with multi-region disaster recovery
 - **Cost Efficiency**: 30-40% cost reduction through optimization
 - **Security**: SOC2/HIPAA compliant with comprehensive audit trails
+
 ---
 
 ## 14. Common Production Issues & Solutions

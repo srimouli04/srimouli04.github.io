@@ -1,0 +1,15 @@
+---
+layout: studio
+title: Writing
+description: "Technical writing on AI architecture, machine learning, speech intelligence, and the trade-offs behind production systems."
+permalink: /writing/
+---
+<div class="shell">
+  <header class="page-header"><p class="eyebrow">THE ENGINEERING JOURNAL</p><h1>Writing<span>.</span></h1><p>Technical deep dives, personal perspectives, and developments worth paying attention to. Architecture, AI, and the decisions behind the systems.</p></header>
+  <div class="journal-streams" aria-label="What I publish"><p><strong>Articles</strong><span>Architecture, implementation, and technical trade-offs.</span></p><p><strong>Views</strong><span>Essays, opinions, and notes from my reading.</span></p><p><strong>News</strong><span>Selected developments with context and source links.</span></p></div>
+  <div class="archive-tools" data-search-tools hidden><div class="search-label"><label for="article-search">Search articles</label><input id="article-search" type="search" aria-label="Search articles" placeholder="Try “deep learning” or “LLM”…" autocomplete="off" aria-controls="article-grid"></div><p class="archive-count" id="search-status" role="status" aria-live="polite">{{ site.posts.size }} articles</p></div>
+  <div class="archive-filters" data-kind-filters role="group" aria-label="Filter writing by type" hidden><button type="button" data-kind="all" aria-pressed="true">All writing</button><button type="button" data-kind="article" aria-pressed="false">Articles</button><button type="button" data-kind="view" aria-pressed="false">Views</button><button type="button" data-kind="news" aria-pressed="false">News</button></div>
+  <div class="archive-grid article-list" id="article-grid">{% for post in site.posts %}{% include studio-card.html post=post index=forloop.index searchable=true %}{% endfor %}</div>
+  <nav class="archive-pagination" aria-label="Writing pages" data-archive-pagination hidden><button type="button" data-page-previous>← Previous</button><span data-page-status></span><button type="button" data-page-next>Next →</button></nav>
+  <p class="empty-state" id="search-empty" hidden>No entries here yet. Try another type or search term.</p>
+</div>

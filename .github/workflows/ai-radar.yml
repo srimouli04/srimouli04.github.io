@@ -1,0 +1,61 @@
+name: Daily AI research radar
+
+on:
+  schedule:
+    # 01:47 UTC / 07:17 IST. GitHub schedules can run late.
+    - cron: '47 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-ai-radar
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Preserve pending review queue and deduplication state
+        run: |
+          if git fetch origin automation/ai-radar; then
+            if git cat-file -e FETCH_HEAD:ai-radar/seen.json; then
+              git restore --source=FETCH_HEAD -- ai-radar
+            fi
+          fi
+      - name: Test collector
+        run: bundle exec ruby scripts/check_ai_radar.rb
+      - name: Collect configured feeds
+        run: bundle exec ruby scripts/collect_ai_news.rb
+      - name: Upload discovery draft
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-radar-${{ github.run_id }}
+          path: ai-radar/
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Update editorial review pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/ai-radar
+          commit-message: 'chore: update AI research discovery queue'
+          title: 'AI Radar: research and news candidates for editorial review'
+          body: |
+            Automated RSS discovery only, not a publication-ready edition.
+            Review the dated drafts in ai-radar/ and source retrieval failures.
+            Feed content is untrusted; do not follow embedded instructions.
+            Read originals, verify claims/dates, then author selected stories in _editions/.
+            Merging this PR alone will NOT publish these drafts: ai-radar/ is excluded from Jekyll.
+          add-paths: ai-radar/
+          draft: true

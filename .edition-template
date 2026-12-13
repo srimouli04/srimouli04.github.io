@@ -1,0 +1,18 @@
+---
+title: "A specific theme for this edition"
+date: 2026-12-13
+edition_type: Research & engineering
+description: "One sentence explaining this edition."
+stories:
+  - id: unique-story-slug
+    section: Research
+    title: "Your own headline"
+    source_name: "Original publication / authors"
+    source_url: https://example.com/original-source
+    published: "2026-12-13"
+    summary: "A factual summary grounded in the source."
+    why_it_matters: "What this changes or helps a reader understand."
+    engineering_lens: "Your analysis, caveats, or a question to investigate."
+---
+
+Your editorial introduction. Repeat story entries as needed. The first story is the lead.

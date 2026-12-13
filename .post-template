@@ -1,20 +1,47 @@
 ---
-title: 
-summary: 
-tags:
-excerpt_separator: <!--more-->
-image: /images/link-to-image.jpg
-photographer: Name of the Photographer
-handle: handleofthephotographer
+layout: post
+title: "Your article title"
+question: "What question does this article explore?"
+category: AI systems
+kind: article
+# reading = centered; wide = full-width diagrams, tables, and code.
+reader_width: reading
+description: "A short, useful summary for the article card and search engines."
+tags: [AI, engineering]
+# On substantive rewrites, preserve the filename/date and add revised: YYYY-MM-DD.
+# Use two or three specific takeaways; prerequisites are optional for essays.
+prerequisites: "Basic familiarity with the topic."
+takeaways:
+  - "The central design decision and why it matters."
+  - "The trade-offs and failure modes to watch for."
 published: false
-display_html_image: false
 ---
 
+## The problem
 
+State the question, why it matters, and the scope. For a book note or opinion,
+use “Context” instead. Do not repeat the title or summary in the body.
 
----
+## How it works
 
-Photo by [{{ page.photographer }}][photographer_link] on [Unsplash][unsplash]
+Explain the idea with a concrete example, diagram, or code sample. For an
+opinion, present the argument and distinguish interpretation from evidence.
+Label illustrative code and reference architectures; do not imply deployment.
 
-photographer_link: https://unsplash.com/@{{ page.handleofthephotographer }}?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText
-unsplash: https://unsplash.com?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText
+## Trade-offs and limitations
+
+Describe alternatives, assumptions, failure modes, and the limits of the evidence.
+Do not invent quotations, benchmarks, outcomes, or personal experience.
+
+## A practical next step
+
+Close with a useful decision, checklist, or question—not a second introduction.
+
+## References
+
+Link original sources for factual claims and attribute borrowed images or ideas.
+
+Use H2 for sections and H3 for subsections. Section names may fit the subject;
+the shared layout handles title, author, dates, takeaways, PDF, and sharing.
+Keep the existing publication date and URL when revising. Set `published: true`
+when ready.

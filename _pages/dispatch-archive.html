@@ -1,0 +1,7 @@
+---
+layout: studio
+title: Dispatch archive
+permalink: /dispatch/archive/
+dispatch: true
+---
+<div class="shell dispatch-archive"><header class="page-header"><p class="eyebrow">THE ENGINEERING DISPATCH</p><h1>The archive<span>.</span></h1><p>Every edition, in reverse chronological order. Publication is curated, not tied to an artificial daily quota.</p></header><div class="dispatch-archive-list">{% assign editions = site.editions | sort: 'date' | reverse %}{% for edition in editions %}<article><time datetime="{{ edition.date | date_to_xmlschema }}">{{ edition.date | date: '%b %-d, %Y' }}</time><div><p class="eyebrow">{{ edition.edition_type | escape }} · {{ edition.stories.size }} stories</p><h2><a href="{{ edition.url | relative_url }}">{{ edition.title | escape }}</a></h2><p>{{ edition.description | escape }}</p></div></article>{% else %}<p>No editions published yet.</p>{% endfor %}</div><a class="text-link" href="{{ '/dispatch/' | relative_url }}">Latest edition &rarr;</a></div>
